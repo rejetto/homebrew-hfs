@@ -1,26 +1,26 @@
 class Hfs < Formula
   desc "HTTP File Server"
   homepage "https://rejetto.com/hfs"
-  version "3.5.0-beta5"
+  version "3.4.5"
   license "GPL-3.0-only"
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/rejetto/hfs/releases/download/v#{version}/hfs-mac-arm64-#{version}.zip"
-      sha256 "535a9a6bad7195c2f6eee8d4298a02e68aa9569b20cc6873509a6104101caa84"
+      sha256 "af1b66cf386591e4259dc095bfae108e621cccd21d7c60f855e74d7629585cf3"
     else
       url "https://github.com/rejetto/hfs/releases/download/v#{version}/hfs-mac-x64-#{version}.zip"
-      sha256 "30436692b45a4307c670ae32e49cf79a5e47c4f45b4995ed241d093d6c25c7c4"
+      sha256 "ad3a9bf3e9a6fd5195111432d6b4084b4d939540b6ed32b437b580dc6e928e7f"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
       url "https://github.com/rejetto/hfs/releases/download/v#{version}/hfs-linux-arm64-#{version}.zip"
-      sha256 "be52ebc2071d26924eda3c1c937a796e4200d39c2375906e6937b3e4ef7f32c0"
+      sha256 "fa2318adeb1bb6516d878b5b3e36bb1882f70e9f23fad78d3c9968fcf4bdc0f6"
     else
       url "https://github.com/rejetto/hfs/releases/download/v#{version}/hfs-linux-x64-#{version}.zip"
-      sha256 "17f230152d3db2e8d1d8826f641fe2765a3a9b62c05c852bb2e7d625f0c69f80"
+      sha256 "59f3c8ba0bc35c3dd8ff3fb57e9373ad0dfd0dd941fdc4c9c125808f37d7db20"
     end
   end
 
